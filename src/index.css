@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+@layer components {
+  .align-center {
+    @apply w-full max-w-[1232px] mx-auto;
+  }
+}
